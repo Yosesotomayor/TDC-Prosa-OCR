@@ -1,0 +1,14 @@
+[project]
+name = "tdc-prosa-ocr"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "opencv-python",
+    "paddleocr<3.0.0",
+    "paddlepaddle<3.0.0",
+    "pandas<3.0.0",
+    "python-dotenv>=1.2.2",
+    "setuptools",
+]
